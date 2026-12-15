@@ -869,7 +869,7 @@ shot(L(8, 27.6), L(9, 30.2), (u, t, k) => {
     w.rotation.x = collapse * 0.85;
   });
   put(greenHatKid, -collapse * 0.35, 0.32 - collapse * 0.32, 2.0, 0.25);
-  greenHatKid.rotation.z = collapse * 0.45;
+  greenHatKid.root.rotation.z = collapse * 0.45;
   greenHatKid.pose({
     aLx: collapse > 0.2 ? -2.2 : -1.0,
     aRx: collapse > 0.2 ? -2.1 : -1.0,
